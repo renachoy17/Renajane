@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rena Jane Nacua | Dynamic Glassmorphism Portfolio (Contrast Fixed)</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="antialiased">
+
+    <!-- Top Navigation Header -->
+    <header class="header-nav">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+        
+            <div class="text-3xl font-extrabold tracking-widest text-white">
+               
+                <span class="text-4xl font-mono" style="color: var(--accent-purple);"><span style="color: var(--accent-blue);"></span></span> 
+            </div>
+            <nav id="activity-nav" class="hidden md:flex space-x-8">
+                <a href="#activity-home" class="nav-link text-sm uppercase tracking-wider" data-target="activity-home">Home</a>
+                <a href="#activity-skills" class="nav-link text-sm uppercase tracking-wider" data-target="activity-skills">Skills</a>
+                <a href="#activity-1" class="nav-link text-sm uppercase tracking-wider" data-target="activity-1">About</a>
+                <a href="#activity-projects" class="nav-link text-sm uppercase tracking-wider" data-target="activity-projects">Projects</a>
+                <a href="#activity-contact" class="nav-link text-sm uppercase tracking-wider" data-target="activity-contact">Contact</a>
+            </nav>
+            <button class="md:hidden text-white text-xl p-2 rounded-md hover:bg-gray-700">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <h2 id="main-title" class="text-4xl font-extrabold text-white mb-8 pb-3 transition-colors duration-300 border-b-2 border-gray-700">Home</h2>
+        
+        <section id="activity-home" class="activity-section default-active">
+            <div class="hero-grid grid md:grid-cols-2 gap-10 items-center min-h-[70vh]">
+                <div class="p-4 md:p-0">
+                    <p class="text-2xl font-light text-gray-300 mb-2"></p>
+                    <h1 class="text-6xl md:text-8xl font-black mb-4 leading-tight text-white" style="text-shadow: 0 0 10px rgba(147, 51, 234, 0.7);">
+                        RENA JANE 
+                    </h1>
+                    <h2 class="text-3xl md:text-4xl font-semibold mb-8" style="color: var(--accent-blue);">
+                        Future <span style="color: var(--accent-purple);">Web Developer</span>
+                    </h2>
+
+                <div class="flex space-x-4 mb-10">
+                <a href="https://github.com/yourusername" target="_blank" class="w-12 h-12 flex items-center justify-center rounded-full text-xl glass-card text-white hover:border-violet-500" aria-label="Github"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/yourusername" target="_blank" class="w-12 h-12 flex items-center justify-center rounded-full text-xl glass-card text-white hover:border-violet-500" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://instagram.com/yourusername" target="_blank" class="w-12 h-12 flex items-center justify-center rounded-full text-xl glass-card text-white hover:border-violet-500" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/rena.jane.nakua/" target="_blank" class="w-12 h-12 flex items-center justify-center rounded-full text-xl glass-card text-white hover:border-violet-500" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.tiktok.com/@rena.jane93" target="_blank" class="w-12 h-12 flex items-center justify-center rounded-full text-xl glass-card text-white hover:border-violet-500" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+               </div>
+
+                    
+                    <a href="#activity-1" class="inline-block px-10 py-4 font-bold rounded-full text-lg dynamic-button transition duration-300">
+                        Download CV
+                    </a>
+                </div>
+
+                <div class="flex justify-center md:justify-end">
+                    <div class="w-full max-w-sm md:max-w-md aspect-square rounded-full flex items-center justify-center overflow-hidden glass-card p-10 transition-all duration-500 hover:scale-[1.03] shadow-2xl" style="background: rgba(59, 130, 246, 0.1); border: 2px solid var(--accent-purple);">
+                        <img src="jane.jpg.jpg" alt="Rena Jane Nacua" 
+                    </div>
+                </div>
+            </div>
+        </section>
+            
+        <section id="activity-1" class="activity-section">
+            <h3 class="text-3xl font-bold mb-6" style="color: var(--accent-purple); border-bottom: 2px solid var(--accent-blue);">1. Personal Profile | About Me (Activity 1)</h3>
+            <div class="glass-card flex flex-col md:flex-row gap-8 p-8">
+                <img src="rena.jpg.jpg" alt="Rena Jane Nacua " class="w-32 h-32 md:w-48 md:h-48 rounded-lg border-4 border-white/50 flex-shrink-0 object-cover shadow-xl transition-all duration-300 hover:scale-[1.02]">
+                
+                <div>
+                    <h1 class="text-3xl font-extrabold text-white mb-1 mt-4 md:mt-0">Rena Jane Nacua </h1>
+                    <p class="text-lg mb-4 font-semibold" style="color: var(--accent-blue);">STATUS: DIT 3rd Year | Future Web Developer</p>
+                    <p class="text-justify mb-4 text-white leading-relaxed">Rena Jane Nacua , a student passionate about technology and design. I enjoy learning new programming languages and creating innovative solutions. After graduation, my goal is to work as a software developer in a dynamic tech company, focusing on web development. I am a quick learner and dedicated to mastering my craft.</p>
+                    
+                    <h2 class="text-xl font-bold mt-6 mb-3 border-b border-gray-700 pb-2" style="color: var(--accent-purple);">Technical Skills & Focus</h2>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="glass-tag px-3 py-1 rounded-full font-medium transition duration-300 hover:bg-white/20" style="background: rgba(59, 130, 246, 0.3); color: #fff; border: 1px solid rgba(59, 130, 246, 0.6);"><i class="fab fa-html5 mr-1"></i> HTML5</span>
+                        <span class="glass-tag px-3 py-1 rounded-full font-medium transition duration-300 hover:bg-white/20" style="background: rgba(147, 51, 234, 0.3); color: #fff; border: 1px solid rgba(147, 51, 234, 0.6);"><i class="fab fa-css3-alt mr-1"></i> CSS/Tailwind</span>
+                        <span class="glass-tag px-3 py-1 rounded-full font-medium transition duration-300 hover:bg-white/20" style="background: rgba(59, 130, 246, 0.3); color: #fff; border: 1px solid rgba(59, 130, 246, 0.6);"><i class="fab fa-js-square mr-1"></i> JavaScript</span>
+                        <span class="glass-tag px-3 py-1 rounded-full font-medium transition duration-300 hover:bg-white/20" style="background: rgba(147, 51, 234, 0.3); color: #fff; border: 1px solid rgba(147, 51, 234, 0.6);"><i class="fas fa-database mr-1"></i> SQL DB</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+<section id="activity-skills" class="activity-section p-8 bg-gray-900 min-h-screen">
+  <h3 class="text-3xl font-bold mb-10 text-center" style="color: var(--accent-purple); border-bottom: 2px solid var(--accent-blue);">
+    Skills & Expertise
+  </h3>
+
+  <div class="space-y-6 max-w-3xl mx-auto">
+    
+    <!-- HTML Skill -->
+    <div>
+      <p class="text-white font-semibold mb-1">HTML <span class="text-gray-300 text-sm float-right">60%</span></p>
+      <div class="w-full h-4 bg-white/10 rounded-full glass-card overflow-hidden">
+        <div class="h-4 bg-blue-500 rounded-full" style="width: 60%;"></div>
+      </div>
+    </div>
+
+    <!-- CSS Skill -->
+    <div>
+      <p class="text-white font-semibold mb-1">CSS / Tailwind <span class="text-gray-300 text-sm float-right">50%</span></p>
+      <div class="w-full h-4 bg-white/10 rounded-full glass-card overflow-hidden">
+        <div class="h-4 bg-purple-500 rounded-full" style="width: 50%;"></div>
+      </div>
+    </div>
+
+    <!-- JavaScript Skill -->
+    <div>
+      <p class="text-white font-semibold mb-1">JavaScript <span class="text-gray-300 text-sm float-right">70%</span></p>
+      <div class="w-full h-4 bg-white/10 rounded-full glass-card overflow-hidden">
+        <div class="h-4 bg-yellow-400 rounded-full" style="width: 70%;"></div>
+      </div>
+    </div>
+
+    <!-- SQL Skill -->
+    <div>
+      <p class="text-white font-semibold mb-1">SQL <span class="text-gray-300 text-sm float-right">60%</span></p>
+      <div class="w-full h-4 bg-white/10 rounded-full glass-card overflow-hidden">
+        <div class="h-4 bg-indigo-500 rounded-full" style="width: 60%;"></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+        <section id="activity-projects" class="activity-section">
+            <h3 class="text-3xl font-bold mb-6" style="color: var(--accent-purple); border-bottom: 2px solid var(--accent-blue);">Projects | Activities</h3>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6">
+                 <a href="#activity-1" class="block p-5 glass-card transition duration-300 hover:border-violet-500">
+                    <i class="fas fa-user-circle text-3xl mb-3" style="color: var(--accent-purple);"></i>
+                    <p class="text-lg font-semibold text-white">1. Personal Profile</p>
+                    <p class="text-sm text-gray-400">About/Skills Summary</p>
+                 </a>
+                 <a href="#activity-2" class="block p-5 glass-card transition duration-300 hover:border-violet-500">
+                    <i class="fas fa-desktop text-3xl mb-3" style="color: var(--accent-blue);"></i>
+                    <p class="text-lg font-semibold text-white">2. Layout/Grid</p>
+                    <p class="text-sm text-gray-400">UI Design & Responsiveness</p>
+                 </a>
+                 <a href="#activity-3" class="block p-5 glass-card transition duration-300 hover:border-violet-500">
+                    <i class="fas fa-terminal text-3xl mb-3" style="color: var(--accent-purple);"></i>
+                    <p class="text-lg font-semibold text-white">3. JavaScript</p>
+                    <p class="text-sm text-gray-400">Toggle Logic & Functions</p>
+                 </a>
+                 <a href="#activity-4" class="block p-5 glass-card transition duration-300 hover:border-violet-500">
+                    <i class="fas fa-eye text-3xl mb-3" style="color: var(--accent-blue);"></i>
+                    <p class="text-lg font-semibold text-white">4. Pure CSS</p>
+                    <p class="text-sm text-gray-400">Hover Effects</p>
+                 </a>
+                 <a href="#activity-5" class="block p-5 glass-card transition duration-300 hover:border-violet-500">
+                    <i class="fas fa-adjust text-3xl mb-3" style="color: var(--accent-purple);"></i>
+                    <p class="text-lg font-semibold text-white">5. Theme Switch</p>
+                    <p class="text-sm text-gray-400">Dark Mode JS</p>
+                 </a>
+            </div>
+        </section>
+
+        <section id="activity-contact" class="activity-section">
+            <h3 class="text-3xl font-bold mb-8" style="color: var(--accent-purple); border-bottom: 2px solid var(--accent-blue);">Contact | Contact Me</h3>
+            <div class="glass-card max-w-3xl mx-auto p-8">
+                <p class="text-gray-300 mb-8 text-center text-lg">Please feel free to contact me using the details below.</p>
+                
+                <div class="space-y-6 mb-10 border-b border-gray-700 pb-6">
+                    <div class="flex items-center space-x-4 p-4 rounded-lg transition duration-300" style="background: rgba(59, 130, 246, 0.15); border: 1px solid rgba(59, 130, 246, 0.5);">
+                        <i class="fas fa-envelope text-2xl w-8" style="color: var(--accent-blue);"></i>
+                        <div>
+                            <p class="text-sm text-gray-400">Email Address</p>
+                            <span class="text-white font-semibold">renajane@email.com</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-4 p-4 rounded-lg transition duration-300" style="background: rgba(147, 51, 234, 0.15); border: 1px solid rgba(147, 51, 234, 0.5);">
+                        <i class="fas fa-phone-alt text-2xl w-8" style="color: var(--accent-purple);"></i>
+                        <div>
+                            <p class="text-sm text-gray-400">Mobile Phone</p>
+                            <span class="text-white font-semibold">(+63) 912 345 6789</span>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="space-y-4">
+                    <input type="text" placeholder="Your Name" class="w-full p-3 glass-input border border-gray-700 rounded-lg text-white placeholder-gray-500 focus:ring-2 focus:ring-violet-500 focus:border-violet-500 transition duration-200" />
+                    <input type="email" placeholder="Your Email" class="w-full p-3 glass-input border border-gray-700 rounded-lg text-white placeholder-gray-500 focus:ring-2 focus:ring-violet-500 focus:border-violet-500 transition duration-200" />
+                    <textarea placeholder="Your Message" rows="5" class="w-full p-3 glass-input border border-gray-700 rounded-lg text-white placeholder-gray-500 focus:ring-2 focus:ring-violet-500 focus:border-violet-500 transition duration-200"></textarea>
+                    <button type="submit" class="w-full p-3 font-bold rounded-full dynamic-button">
+                        Send Message <i class="fas fa-paper-plane ml-2"></i>
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <section id="activity-2" class="activity-section p-6 bg-gray-900 min-h-screen">
+  <h3 class="text-3xl font-bold mb-8 text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-blue-400 border-b-2 border-blue-500 pb-2">
+    2. Layout/Grid: Multi-Component UI Design
+  </h3>
+
+  <div class="flex flex-col md:flex-row gap-6">
+
+    <!-- Sidebar -->
+    <aside class="flex-shrink-0 w-full md:w-1/4 p-6 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20 shadow-lg transition-transform hover:scale-[1.02]">
+      <h2 class="text-xl font-bold text-white mb-3">Sidebar</h2>
+      <p class="text-gray-200 text-sm">This sidebar demonstrates a modern glassmorphic layout. You can add links or quick info here.</p>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 p-6 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20 shadow-lg transition-transform hover:scale-[1.02]">
+      
+      <!-- Profile -->
+      <div class="flex items-center mb-6 p-4 rounded-xl bg-white/20 border border-white/10 shadow-inner">
+        <img src="rena.jpg.jpg" alt="Profile" class="w-20 h-20 rounded-full border-2 border-purple-400 shadow-md mr-4">
+        <div>
+          <h1 class="text-white font-bold text-lg">Rena Jane Nacua</h1>
+          <h2 class="text-gray-300 text-sm">DIT 3A</h2>
+        </div>
+      </div>
+
+      <!-- Team Table -->
+      <div class="overflow-x-auto mb-6">
+        <table class="w-full border-collapse text-sm text-white/90">
+          <caption class="text-lg font-semibold mb-2 text-white">Team Members</caption>
+          <thead class="bg-purple-500/80 text-white">
+            <tr>
+              <th class="p-3 text-left">Name</th>
+              <th class="p-3 text-left">Skills</th>
+              <th class="p-3 text-left">Contact</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="hover:bg-white/10 transition-all">
+              <td class="p-2">Jane Mae</td>
+              <td class="p-2">HTML</td>
+              <td class="p-2">jane@gmail.com</td>
+            </tr>
+            <tr class="hover:bg-white/10 transition-all">
+              <td class="p-2">Rena Jane</td>
+              <td class="p-2">HTML</td>
+              <td class="p-2">renajane@gmail.com</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Login Box -->
+      <div class="w-full max-w-xs p-6 rounded-xl bg-white/10 backdrop-blur-md border border-white/20 shadow-lg mx-auto">
+        <h3 class="text-white font-bold text-center mb-4">Login</h3>
+        <form>
+          <label class="text-gray-200 text-sm mb-1" for="username">Username</label>
+          <input class="w-full p-2 mb-3 rounded bg-white/20 text-white border border-white/30 placeholder-white/50 focus:ring-2 focus:ring-purple-400" type="text" id="username" placeholder="Enter username" required>
+
+          <label class="text-gray-200 text-sm mb-1" for="password">Password</label>
+          <input class="w-full p-2 mb-4 rounded bg-white/20 text-white border border-white/30 placeholder-white/50 focus:ring-2 focus:ring-purple-400" type="password" id="password" placeholder="Enter password" required>
+
+          <button class="w-full py-2 rounded-full bg-gradient-to-r from-purple-400 to-blue-400 font-semibold hover:scale-[1.02] transition-all text-white">
+            Login
+          </button>
+        </form>
+      </div>
+
+    </main>
+  </div>
+</section>
+
+<section id="activity-3" class="activity-section">
+  <h3 class="text-3xl font-bold mb-10 text-center" style="color: #9133ea; border-bottom: 2px solid #3b82f6;">
+    3. JavaScript: Interactive Profile Card
+  </h3>
+
+  <div class="flex justify-center">
+    <div class="glass-card relative p-8 max-w-sm w-full text-center transition-shadow duration-300 hover:shadow-[0_0_25px_rgba(147,51,234,0.7)]">
+
+      <!-- Profile Image -->
+      <div class="w-28 h-28 mx-auto rounded-full border-4 border-purple-500 overflow-hidden shadow-lg mb-4 transition-transform duration-300 hover:scale-105">
+        <img src="rena.jpg.jpg" alt="Rena Jane " class="w-full h-full object-cover">
+      </div>
+
+      <h4 class="text-2xl font-bold text-white mb-2">Rena Jane Nacua </h4>
+      <p class="text-gray-300 text-sm mb-4">Passionate about clean UI and accessible web experiences.</p>
+
+      <button id="btn-aboutme" class="px-8 py-3 font-bold rounded-full bg-gradient-to-r from-purple-400 to-blue-400 text-white hover:scale-[1.02] transition-all duration-200">
+        ABOUT ME
+      </button>
+
+      <div id="info" class="mt-6 text-white text-base overflow-hidden max-h-0 transition-all duration-500 ease-in-out border-l-4 border-purple-500 pl-4">
+        <p>I am a self-made programmer, my passion runs through my blood. I love learning new technologies and creating interactive web interfaces.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    const btnAboutme = document.getElementById("btn-aboutme");
+    const divAboutme = document.getElementById("info");
+
+    btnAboutme.addEventListener("click", function () {
+      if (divAboutme.style.maxHeight && divAboutme.style.maxHeight !== "0px") {
+        divAboutme.style.maxHeight = "0";
+        btnAboutme.textContent = "ABOUT ME";
+      } else {
+        divAboutme.style.maxHeight = divAboutme.scrollHeight + "px";
+        btnAboutme.textContent = "SHOW LESS";
+      }
+    });
+  </script>
+</section>
+
+        
+       <section id="activity-4" class="activity-section">
+  <h3 class="text-3xl font-bold mb-10 text-center" style="color: var(--accent-purple); border-bottom: 2px solid var(--accent-blue);">
+    4. CSS Hover Reveal (Pure CSS)
+  </h3>
+
+  <div class="flex justify-center">
+    <div class="glass-card relative group overflow-hidden p-8 max-w-sm w-full text-center transition-shadow duration-300 hover:shadow-[0_0_25px_rgba(59,130,246,0.7)]">
+
+      <!-- Profile Image -->
+      <div class="w-28 h-28 mx-auto rounded-full border-4 border-blue-500 overflow-hidden shadow-lg transition-transform duration-300 group-hover:scale-105">
+        <img src="rena.jpg.jpg" alt="Profile Picture" class="w-full h-full object-cover">
+      </div>
+
+      <!-- Title & Instructions -->
+      <h4 class="text-2xl font-bold text-white mt-4 mb-2">ACCESS PROFILE</h4>
+      <p class="text-gray-300 text-sm mb-4">Hover over the card to reveal hidden information.</p>
+
+      <!-- Hidden Bio -->
+      <div class="absolute inset-0 bg-black/90 backdrop-blur-md flex items-center justify-center p-6 transform translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-in-out">
+        <p class="text-white text-center text-base italic font-light border-l-4 border-violet-500 pl-4">
+          Passionate about clean UI and accessible web experiences. 
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+        <section id="activity-5" class="activity-section">
+            <h3 class="text-3xl font-bold mb-10" style="color: var(--accent-purple); border-bottom: 2px solid var(--accent-blue);">5. JavaScript: Theme Mode Switch (User Preference)</h3>
+            
+            <div id="a5-wrapper" class="p-8 rounded-lg transition-colors duration-500 flex justify-center items-center text-white" style="background: rgba(0, 0, 0, 0.1); border: 1px solid rgba(255, 255, 255, 0.1);">
+                <div class="a5-card glass-card p-8 transition-colors duration-500 hover:scale-[1.01]">
+                    <img src="rena.jpg.jpg" alt="Rena Jane" class="w-20 h-20 mx-auto mb-4 rounded-full border-4 border-blue-500 shadow-lg" />
+
+                    <h4 class="text-2xl font-bold text-white mb-2 text-center">SYSTEM THEME CONTROL</h4>
+
+                    <p class="text-gray-300 text-sm mb-6 text-center">Click the switch to toggle between Dark Mode and Light Mode.</p>
+
+                    <div class="a5-toggle-container flex justify-center items-center gap-4 mt-6">
+                        <i class="fas fa-sun text-3xl text-yellow-400 transition-colors duration-500"></i>
+                        <label class="relative inline-block w-16 h-8">
+                          <input type="checkbox" id="a5-darkModeToggle" class="opacity-0 w-0 h-0" />
+                          <span class="a5-slider absolute cursor-pointer inset-0 rounded-full transition-colors duration-400 shadow-inner" style="background-color: var(--accent-purple);">
+                              <span class="a5-slider-thumb absolute content-[''] h-6 w-6 left-1 bottom-1 bg-white rounded-full transition-transform duration-400 shadow-md"></span>
+                          </span>
+                        </label>
+                        <i class="fas fa-moon text-3xl text-indigo-400 transition-colors duration-500"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
